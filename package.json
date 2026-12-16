@@ -15,38 +15,52 @@
     "preview": "vite preview"
   },
   "dependencies": {
-    "@logseq/libs": "^0.3.4",
+    "@logseq/libs": "^0.3.6",
     "classnames": "^2.5.1",
-    "codemirror": "^5",
+    "codemirror": "^5.65.21",
     "codemirror-editor-vue3": "^2.8.0",
-    "dompurify": "^3.4.15",
-    "highlight.js": "^11.12.0",
-    "hotkeys-js": "^3.13.7",
-    "marked": "^16.4.0",
-    "monaco-editor": "^0.52.0",
-    "pinia": "^2.2.4",
-    "pinia-plugin-persistedstate": "^4.1.2",
+    "dompurify": "^3.5.1",
+    "highlight.js": "^11.13.0",
+    "hotkeys-js": "^3.13.15",
+    "marked": "^16.4.2",
+    "monaco-editor": "^0.52.2",
+    "pinia": "^3.0.4",
+    "pinia-plugin-persistedstate": "^4.7.1",
     "simple-mind-map": "^0.11.2",
-    "vue": "^3.5.12",
-    "vue-i18n": "^10.0.4"
+    "vue": "^3.5.47",
+    "vue-i18n": "^11.5.2"
   },
   "devDependencies": {
     "@semantic-release/changelog": "^6.0.3",
     "@semantic-release/exec": "^6.0.3",
     "@semantic-release/git": "^10.0.1",
-    "@semantic-release/npm": "^12.0.1",
-    "@types/node": "^22.7.5",
-    "@vitejs/plugin-vue": "^5.1.4",
-    "autoprefixer": "^10.4.20",
-    "daisyui": "^4.12.13",
-    "eslint": "^9.12.0",
+    "@semantic-release/npm": "^12.0.2",
+    "@types/node": "^22.20.8",
+    "@vitejs/plugin-vue": "^6.1.1",
+    "autoprefixer": "^10.7.1",
+    "daisyui": "^4.12.24",
+    "eslint": "^9.39.5",
     "logseq-proxy": "^0.1.2",
     "path": "^0.12.7",
-    "postcss": "^8.4.47",
-    "semantic-release": "^24.1.2",
-    "tailwindcss": "^3.4.13",
-    "typescript": "^5.6.3",
-    "vite": "^5.4.8",
+    "postcss": "^8.5.35",
+    "semantic-release": "^24.2.9",
+    "tailwindcss": "^3.4.19",
+    "typescript": "^5.9.3",
+    "vite": "^7.3.8",
     "vite-plugin-importer": "^0.2.5"
+  },
+  "pnpm": {
+    "overrides": {
+      "logseq-proxy>@logseq/libs": "^0.3.6",
+      "dompurify": "^3.5.1",
+      "katex": "^0.18.2",
+      "uuid@9": "^11.1.1",
+      "yaml@2": "^2.8.3"
+    },
+    "peerDependencyRules": {
+      "ignoreMissing": [
+        "@nuxt/kit"
+      ]
+    }
   }
 }
